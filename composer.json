@@ -19,7 +19,7 @@
         "php-parallel-lint/php-console-highlighter": "^1.0.0",
         "php-parallel-lint/php-parallel-lint": "^1.4.0",
         "phpstan/phpstan": "^2.4.0",
-        "phpunit/phpunit": "^13.5.1",
+        "phpunit/phpunit": "^13.5.2",
         "rector/rector": "^2.9.4",
         "roave/backward-compatibility-check": "^8.19.0",
         "shipmonk/coverage-guard": "^1.2.0",
