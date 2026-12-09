@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "a98dda22673fbb3898222229c37424e5",
+    "content-hash": "cedf9a16278621e1f73dfa082874a21a",
     "packages": [
         {
             "name": "azjezz/psl",
@@ -8611,27 +8611,27 @@
         },
         {
             "name": "wyrihaximus/coding-standard",
-            "version": "4.5.0",
+            "version": "4.6.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/WyriHaximus/php-coding-standard.git",
-                "reference": "9f77323bece0aa6359ba28c61ab15fd932834672"
+                "reference": "0a3e548116f91138296910acc4729c2543b42fe7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/WyriHaximus/php-coding-standard/zipball/9f77323bece0aa6359ba28c61ab15fd932834672",
-                "reference": "9f77323bece0aa6359ba28c61ab15fd932834672",
+                "url": "https://api.github.com/repos/WyriHaximus/php-coding-standard/zipball/0a3e548116f91138296910acc4729c2543b42fe7",
+                "reference": "0a3e548116f91138296910acc4729c2543b42fe7",
                 "shasum": ""
             },
             "require": {
                 "dealerdirect/phpcodesniffer-composer-installer": "^1.2.1",
                 "doctrine/coding-standard": "^14.0.0",
                 "php": "^8.4",
-                "slevomat/coding-standard": "^8.31.3",
+                "slevomat/coding-standard": "^8.32.0",
                 "squizlabs/php_codesniffer": "^4.0.4"
             },
             "require-dev": {
-                "wyrihaximus/makefiles": "^0.15.5"
+                "wyrihaximus/makefiles": "^0.16.2"
             },
             "type": "phpcodesniffer-standard",
             "extra": {
@@ -8651,7 +8651,7 @@
             "description": "WyriHaximus Coding Standard",
             "support": {
                 "issues": "https://github.com/WyriHaximus/php-coding-standard/issues",
-                "source": "https://github.com/WyriHaximus/php-coding-standard/tree/4.5.0"
+                "source": "https://github.com/WyriHaximus/php-coding-standard/tree/4.6.0"
             },
             "funding": [
                 {
@@ -8659,8 +8659,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-07T23:16:35+00:00",
-            "published-time": "2026-11-07T23:17:23+00:00"
+            "time": "2026-12-08T19:47:58+00:00",
+            "published-time": "2026-12-08T19:49:14+00:00"
         }
     ],
     "packages-dev": [
