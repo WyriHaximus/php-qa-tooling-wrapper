@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "711729c5ed9efc75863feae680bc8d6f",
+    "content-hash": "612c9591aae92a9d2e1c7221e5da7316",
     "packages": [
         {
             "name": "beberlei/assert",
