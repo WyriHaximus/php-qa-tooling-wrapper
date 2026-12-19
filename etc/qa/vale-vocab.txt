@@ -1086,12 +1086,9 @@ decbin
 dechex
 decoct
 decode
-deep-copy
-deep_copy
 deepclone_from_array
 deepclone_hydrate
 deepclone_to_array
-deepcopy
 default
 default_timezone
 define
@@ -2203,7 +2200,6 @@ mutable_map
 mutable_set
 mutable_vector
 mutator
-myclabs
 mysql_close
 mysql_connect
 mysql_create_db
