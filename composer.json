@@ -23,7 +23,7 @@
         "rector/rector": "^2.9.8",
         "roave/backward-compatibility-check": "^8.27.0",
         "shipmonk/coverage-guard": "^1.2.0",
-        "squizlabs/php_codesniffer": "^4.0.4",
+        "squizlabs/php_codesniffer": "^4.0.5",
         "wyrihaximus/coding-standard": "^4.6.0"
     },
     "require-dev": {
