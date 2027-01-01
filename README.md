@@ -42,7 +42,7 @@ Works out of the box when combined with [`wyrihaximus/makefiles`](https://github
 
 # License
 
-Copyright © 2026 Cees-Jan Kiewiet
+Copyright © 2027 Cees-Jan Kiewiet
 
 <!-- vale proselint.CurlyQuotes = NO -->
 <!-- vale write-good = NO -->
