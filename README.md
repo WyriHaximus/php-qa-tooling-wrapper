@@ -22,6 +22,7 @@ Works out of the box when combined with [`wyrihaximus/makefiles`](https://github
 # Included tooling
 
 <!-- included-tooling:start -->
+* [`boundwize/structarmed`](https://packagist.org/packages/boundwize/structarmed)
 * [`ergebnis/composer-normalize`](https://packagist.org/packages/ergebnis/composer-normalize)
 * [`ergebnis/phpunit-slow-test-detector`](https://packagist.org/packages/ergebnis/phpunit-slow-test-detector)
 * [`icanhazstring/composer-unused`](https://packagist.org/packages/icanhazstring/composer-unused)
