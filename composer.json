@@ -28,7 +28,7 @@
         "wyrihaximus/coding-standard": "^4.6.0"
     },
     "require-dev": {
-        "wyrihaximus/makefiles": "^0.16.4"
+        "wyrihaximus/makefiles": "^0.17.0"
     },
     "conflict": {
         "azjezz/psl": "<6.4.0",
